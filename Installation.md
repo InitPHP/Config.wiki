@@ -4,9 +4,9 @@
 
 | | |
 | --- | --- |
-| PHP | `^8.1` (tested up to 8.4) |
+| PHP | `^8.2` (tested on 8.2 – 8.5) |
 | Extensions | None |
-| Runtime dependencies | [`initphp/parameterbag`](https://packagist.org/packages/initphp/parameterbag) `^2.0` |
+| Runtime dependencies | [`initphp/parameterbag`](https://packagist.org/packages/initphp/parameterbag) `^3.0` |
 
 `initphp/parameterbag` is pulled in automatically by Composer. Development
 dependencies (PHPUnit, PHPStan, PHP-CS-Fixer) live under `require-dev` and
@@ -52,10 +52,10 @@ requires `vendor/autoload.php` before instantiating anything.
 
 Every PR runs the test matrix against:
 
-- PHP 8.1
 - PHP 8.2
 - PHP 8.3
 - PHP 8.4
+- PHP 8.5
 
 The pipeline also runs static analysis (PHPStan, level 8) and a coding
 standard check (PHP-CS-Fixer). If you discover a regression on a

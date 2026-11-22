@@ -80,7 +80,7 @@ Calling `reset()` when no instance exists yet is safe — it is a no-op.
 ## The facade cannot be instantiated
 
 `Config` is a pure static utility: its constructor is `private`, so
-`new Config()` is a compile-time error. Use the static methods, or inject
+`new Config()` throws an `Error`. Use the static methods, or inject
 a [`Library`](The-Library-Object) when you want an object.
 
 ## Facade or object?
